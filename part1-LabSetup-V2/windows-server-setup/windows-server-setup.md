@@ -4,7 +4,7 @@ I installed Windows Server 2025 on VMWare from the ISO file normally. Then, I re
 
 ## Rename The Server
 
-I navigated to System, changed its name to **Hexterika-Cyberlab-DC** as shown in the screenshots below. Of course, the DC part means Domain Controller, not DC in the USA. "Insert Laughing Emoji."
+I navigated to System, changed its name to **HC-DC01** as shown in the screenshots below. Of course, the DC part means Domain Controller, not DC in the USA. "Insert Laughing Emoji."
 
 ![win-server-rename-1.png](./images/win-server-rename-1.png)
 
@@ -54,16 +54,10 @@ Restart the machine to complete the Active Directory installation steps.
 
 ![1]()
 
-As you can see in the screenshot below, I named the forest as **HEXTERIKA_CYBERLAB.lab**.
-
-Note that I tried to use **HEXTERIKA-CYBERLAB.lab** but the installation wizard did not allow me to. Witht the current name **HEXTERIKA_CYBERLAB.lab**, it is long and it got truncate in the NetBios step.
+As you can see in the screenshot below, I named the forest as **To be specified**.
 
 ![2]()
 
 ![3]()
 
 ![4]()
-
-As you can see in the below screenshot, NetBios cut my forest name short.
-
-![5]()

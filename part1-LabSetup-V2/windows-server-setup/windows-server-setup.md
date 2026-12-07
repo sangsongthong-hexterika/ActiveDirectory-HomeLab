@@ -52,7 +52,7 @@ Restart the machine to complete the Active Directory installation steps.
 
 ## Promote To Domain Controller (DC)
 
-![1]()
+![1](./images/promote-to-DC-1.png)
 
 As you can see in the screenshot below, I named the forest as **To be specified**.
 
@@ -61,3 +61,13 @@ As you can see in the screenshot below, I named the forest as **To be specified*
 ![3]()
 
 ![4]()
+
+## Check If Promoting To A DC Is A Successful
+
+![check-promote-to-DC-success-1.png](./images/check-promote-to-DC-success-1.png)
+
+![check-promote-to-DC-success-2.png](./images/check-promote-to-DC-success-2.png)
+
+![check-promote-to-DC-success-3.png](./images/check-promote-to-DC-success-3.png)
+
+![check-promote-to-DC-success-4.png](./images/check-promote-to-DC-success-4.png)

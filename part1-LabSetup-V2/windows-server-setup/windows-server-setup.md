@@ -56,11 +56,23 @@ Restart the machine to complete the Active Directory installation steps.
 
 As you can see in the screenshot below, I named the forest as **To be specified**.
 
-![2]()
+![2](./images/promote-to-DC-2.png)
 
-![3]()
+![3](./images/promote-to-DC-3.png)
 
-![4]()
+![4](./images/promote-to-DC-4.png)
+
+![5](./images/AD-install-5.png)
+
+![6](./images/AD-install-6.png)
+
+![7](./images/AD-install-7.png)
+
+![8](./images/AD-install-8.png)
+
+![9](./images/promote-to-DC-9.png)
+
+![10](./images/promote-to-DC-10.png)
 
 ## Check If Promoting To A DC Is A Successful
 
@@ -71,3 +83,35 @@ As you can see in the screenshot below, I named the forest as **To be specified*
 ![check-promote-to-DC-success-3.png](./images/check-promote-to-DC-success-3.png)
 
 ![check-promote-to-DC-success-4.png](./images/check-promote-to-DC-success-4.png)
+
+## Set The Windows Server Domain Controller A Static IP
+
+![win-server-set-static-ip-1.png](./images/win-server-set-static-ip-1.png)
+
+![win-server-set-static-ip-2.png](./images/win-server-set-static-ip-2.png)
+
+![win-server-set-static-ip-3.png](./images/win-server-set-static-ip-3.png)
+
+![win-server-set-static-ip-4.png](./images/win-server-set-static-ip-4.png)
+
+![win-server-set-static-ip-5.png](./images/win-server-set-static-ip-5.png)
+
+## Kali Static IP Set Up
+
+In this lab I will set the Kali machine to a static IP so the IP does not change when I need it. This will become important for my security relate part of the lab later. For now, this will show how I assigned a static IP to a Linux machine, Kali.
+
+![1](./images/kali-set-static-IP-1.png)
+
+![2](./images/kali-set-static-IP-2.png)
+
+![3](./images/kali-set-static-IP-3.png)
+
+![4](./images/kali-set-static-IP-4.png)
+
+![5](./images/kali-set-static-IP-5.png)
+
+Note that on a Linux machine, the keyword **dynamic** means the network is using DHCP while the **noprefixroute** means it is a manual mode as shown in the below screenshots.
+
+![kali-DHCP-yes.png](./images/kali-DHCP-yes.png)
+
+![kali-DHCP-no.png](./images/kali-DHCP-no.png)
